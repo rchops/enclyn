@@ -1,0 +1,22 @@
+# This repo is PUBLIC. It must contain ONLY curated, releasable material (README + assets).
+# Never let backend/moat file types in, even by accident.
+.env
+*.env
+*.gguf
+*.bin
+*.safetensors
+*.jsonl
+*.pem
+mcp-env/
+.venv/
+__pycache__/
+*.pyc
+chroma_db/
+benchmark/traces/
+benchmark/runs/
+distill/
+MODEL_PLAN.md
+RESUME_HERE.md
+.DS_Store
+.vscode/
+.idea/
