@@ -42,4 +42,6 @@ We wrote the questions ourselves, about open designs. If you have a design that 
 
 It is free for the first teams, in exchange for telling us what it got wrong. Write to rohancho@umich.edu.
 
+[enclyn.xyz](https://enclyn.xyz)
+
 Rohan Chopra, University of Michigan
