@@ -2,7 +2,7 @@
 
 **Ask how your chip is built. Get an answer you can check, on a machine that is not connected to anything.**
 
-The most valuable data in the world is confidential, and the people who own it are locked out of AI. Enclyn runs where that data already is.
+The world's most valuable data is confidential, and the people who own it are locked out of AI. Enclyn is the AI those teams are allowed to use: a specialized system, not just a language model, that runs entirely on their own machines, tackling chip design first.
 
 ## How it works
 
@@ -31,10 +31,12 @@ It installs from one file with the network switched off, on Linux or in WSL.
 
 | Test | Result |
 |---|---|
-| 60 unseen questions about Gemmini, an open chip from Berkeley, with an untrained 8B model on a laptop | 56 right |
-| The same about NVDLA, NVIDIA's open design. Nothing was tuned on it | 54 right |
+| 60 unseen questions about Gemmini, an open chip from Berkeley, with an untrained 8B model on a laptop | 57 right |
+| The same about NVDLA, NVIDIA's open design. Nothing was tuned on it | 55 right |
+| GPT-6.3 Astra and Claude Opus 5.6 on the same 60 Gemmini questions, December 30 | 25 and 29 from the question alone, 58 and 57 as cloud agents reading the whole design |
+| Hard questions that need several steps, 288 in wordings it had never seen | from 42 to 137 right |
 | Change report on 94 pairs of versions of three open designs, checked against git | 29,258 changes reported, all on changed lines |
-| Time for one answer on a laptop with an 8 GB graphics card | 2 to 8 seconds |
+| Time for one answer on a laptop with an 8 GB graphics card | 2.4 seconds in the middle |
 
 We wrote the questions ourselves, about open designs. If you have a design that is harder, we would like to hear about it.
 
