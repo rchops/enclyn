@@ -42,7 +42,9 @@ We wrote the questions ourselves, about open designs. If you have a design that 
 
 ## Try it
 
-It is free for the first teams, in exchange for telling us what it got wrong. Write to rohancho@umich.edu.
+**[Download version 0.1](https://github.com/rchops/enclyn/releases/tag/v0.1.0)** for Linux and WSL. It comes with an open processor to try it on, and the install steps are on the release page.
+
+On your own design, it is free for the first teams, in exchange for telling us what it got wrong. Write to rohancho@umich.edu.
 
 [enclyn.xyz](https://enclyn.xyz)
 
