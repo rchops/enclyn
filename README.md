@@ -46,6 +46,8 @@ We wrote the questions ourselves, about open designs. If you have a design that 
 
 On your own design, it is free for the first teams, in exchange for telling us what it got wrong. Write to rohancho@umich.edu.
 
+Before you install, your legal team can read the [evaluation terms](TERMS.md): free for 90 days on up to 10 computers, and your data stays yours. The installer asks you to accept them.
+
 [enclyn.xyz](https://enclyn.xyz)
 
 Rohan Chopra, University of Michigan
