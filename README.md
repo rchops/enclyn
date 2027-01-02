@@ -31,7 +31,7 @@ It installs from one file with the network switched off, on Linux or in WSL.
 
 | Test | Result |
 |---|---|
-| 60 unseen questions about Gemmini, an open chip from Berkeley, with an untrained 8B model on a laptop | 57 right |
+| 60 unseen questions about Gemmini, an open chip from Berkeley, with an 8 billion parameter model on a laptop | 57 right |
 | The same about NVDLA, NVIDIA's open design. Nothing was tuned on it | 55 right |
 | GPT-6.3 Astra and Claude Opus 5.6 on the same 60 Gemmini questions, December 30 | 25 and 29 from the question alone, 58 and 57 as cloud agents reading the whole design |
 | Hard questions that need several steps, 288 in wordings it had never seen | from 42 to 137 right |
