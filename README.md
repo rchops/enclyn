@@ -48,7 +48,7 @@ On Linux, or on Windows inside WSL, one command downloads it, checks it and inst
 curl -fsSL https://raw.githubusercontent.com/rchops/enclyn/main/install.sh | bash
 ```
 
-Then, in a new terminal, open it on your design, the folder with your Verilog or SystemVerilog files:
+At the end it offers to open Enclyn right away, on the example. After that, in any new terminal, open it on your design, the folder with your Verilog or SystemVerilog files:
 
 ```bash
 enclyn /path/to/your/rtl
@@ -56,7 +56,7 @@ enclyn /path/to/your/rtl
 
 After that, `enclyn` opens the design you used last. Enclyn reads your files where they are and never changes them, so there is nothing to upload. An open processor, Ibex, comes with it, so `enclyn` on its own opens that first.
 
-**What the command does**, and how to do it by hand: it downloads [version 0.1.1](https://github.com/rchops/enclyn/releases/tag/v0.1.1) in three parts, only because GitHub keeps each file under 2 GB and the package holds the 4.6 GB model, so it needs no network once downloaded. It checks every part, joins them, unpacks them into `~/enclyn` and runs the installer, which asks you to accept the terms and makes `enclyn` work in any folder. You can read [the script](install.sh) first, or download the three parts from the release page and follow the steps there. You need 8 GB of free memory and 14 GB of disk. On Windows, your files are under `/mnt/c/Users/yourname`.
+**What the command does**, and how to do it by hand: it downloads [version 0.1.1](https://github.com/rchops/enclyn/releases/tag/v0.1.1) in three parts, only because GitHub keeps each file under 2 GB and the package holds the 4.6 GB model, so it needs no network once downloaded. It asks you to accept the terms, checks every part, joins them, unpacks them into `~/enclyn` and runs the installer, which makes `enclyn` work in any folder. Then it asks whether to open Enclyn now. You can read [the script](install.sh) first, or download the three parts from the release page and follow the steps there. You need 8 GB of free memory and 14 GB of disk. On Windows, your files are under `/mnt/c/Users/yourname`.
 
 On your own design, it is free for the first teams, in exchange for telling us what it got wrong. Write to rohancho@umich.edu.
 

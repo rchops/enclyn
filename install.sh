@@ -58,6 +58,20 @@ cat "$NAME.part1" "$NAME.part2" "$NAME.part3" | tar -xf -
 rm -f "$NAME.part1" "$NAME.part2" "$NAME.part3"
 
 "$DIR/enclyn-$VERSION/install.sh" --accept-terms
+
+# This terminal started before enclyn was on its PATH, so offer to open the app from here, by its full path.
+# ENCLYN_NO_START=1 skips the question.
+echo
+if [ "${ENCLYN_NO_START:-}" != 1 ] && { exec 4</dev/tty; } 2>/dev/null; then
+  read -r -u 4 -p "Open Enclyn now? [Y/n] " open || open=n
+  case "$open" in
+    ""|y|Y|yes|Yes)
+      echo "Opening Enclyn in your browser. It runs until you press Ctrl+C or close this terminal."
+      echo "Next time, in a new terminal: enclyn"
+      exec "$DIR/enclyn-$VERSION/enclyn" <&4 ;;
+  esac
+fi
+echo "To start it, open a new terminal and type: enclyn"
 }
 
 main "$@"
